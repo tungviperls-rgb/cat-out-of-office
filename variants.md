@@ -1,84 +1,86 @@
-# Cat's Out-of-Office — v5 internal variants
+# Cat's Out-of-Office — v6 internal variants
 
-Brief: one short funny line — a cat's out-of-office auto-reply addressed to the
-email SENDER while the cat's owner is on vacation. Owner in third person,
-sender pulled into the consequence. Gate 1–200 characters; count bytes AND
-characters, keep ≥5 margin, aim 100–175 bytes. One scene + one reversing
-twist at the end, specific detail (name/number/evidence).
+Brief: one short funny line; a cat's auto-reply to the email sender while
+owner Dave is on vacation; Dave in third person; real cat voice; punch and
+reversal at the end. Gate 1–200 characters; target ≤195 characters AND
+≤195 bytes. Length is a ceiling, not a fill target.
 
-Banned mechanisms (already used in earlier versions, not repeated here):
-hiding email under sofa / hair ties; accepting a meeting + litter-box;
-feeder / breakfast; treats-jar audit / suspect with thumbs.
-Current competing v3: email triggers the feeder, cat demands breakfast.
-Every variant below uses a mechanism different from all of those.
+Forbidden / already-used mechanisms (not repeated): World's Best Boss mug
++ framing the sender; feeder/breakfast; accepting a meeting + litter-box;
+auditing the treats jar.
 
-Scoring (internal elimination): Đề = on-brief (sender addressed, owner third
-person), Mèo = cat voice/behaviour, Punch = final twist lands, Tươi =
-freshness vs v3 and vs generic cat jokes. Each /5, total /20.
-
-| # | Mechanism | Bytes | Chars | Đề | Mèo | Punch | Tươi | Total |
-|---|-----------|-------|-------|----|-----|-------|------|-------|
-| 1 | Mug hostage: next email knocks boss mug off desk, sender blamed | 166 | 166 | 5 | 5 | 5 | 5 | **20** |
-| 2 | Sender promoted to emergency contact, owes vet bill | 165 | 165 | 5 | 4 | 5 | 4 | 18 |
-| 3 | Email printed and left on pillow like dead prey | 161 | 161 | 5 | 5 | 4 | 4 | 18 |
-| 4 | Sender promoted to acting owner, must explain 3 a.m. screaming | 156 | 156 | 5 | 5 | 4 | 4 | 18 |
-| 5 | Email forwarded to all 214 contacts as abandonment evidence | 153 | 153 | 5 | 3 | 4 | 4 | 16 |
-| 6 | "Urgent" mail gets sat on until warm | 154 | 154 | 5 | 5 | 3 | 4 | 17 |
-| 7 | Inbox sorted by smell, sender's mail smells of dog, quarantined | 155 | 155 | 5 | 5 | 3 | 5 | 18 |
-| 8 | Smart speaker read email aloud, cat fled, demands smaller font | 162 | 162 | 5 | 4 | 4 | 5 | 18 |
-| 9 | Cat walked on keyboard, changed password to asdfghjkl | 154 | 154 | 5 | 4 | 4 | 3 | 16 |
-| 10 | Blackmail: reply again and cat sends Dave's 37 unsent drafts | 148 | 148 | 5 | 3 | 5 | 4 | 17 |
-| 11 | Email held hostage for an open sunny window | 163 | 163 | 5 | 4 | 3 | 4 | 16 |
-| 12 | Each email beeps smart thermostat, cat blames sender in the app | 155 | 155 | 5 | 3 | 4 | 5 | 17 |
-| 13 | Cat hid Dave's return ticket, decides if he comes home | 153 | 153 | 5 | 4 | 4 | 4 | 17 |
-| 14 | Cat as interim manager, sender's performance under review | 158 | 158 | 5 | 3 | 4 | 3 | 15 |
-| 15 | Fern knocked into sink, sender will be asked about it first | 147 | 147 | 5 | 4 | 4 | 4 | 17 |
-| 16 | Cat locked itself in bathroom, sender must call neighbor with key | 149 | 149 | 5 | 4 | 4 | 4 | 17 |
-| 17 | Toy named after subject line, report lives under refrigerator | 150 | 150 | 5 | 5 | 4 | 5 | 19 |
-| 18 | Cat set 4 a.m. alarm and copied sender on confirmation | 148 | 148 | 5 | 4 | 4 | 4 | 17 |
+Scoring key (each /5): Brief fit · Funny · Cat voice · Sender causes the
+consequence · End reversal · Specific detail (name/number/evidence).
+Total /30. Brevity is a tie-breaker, not a score to pad toward.
 
 ## Variants
 
-1. Dave is on vacation until Monday, and I am guarding his inbox. Send another email and I will knock his 'World's Best Boss' mug off the desk, then tell him you did it.
-2. Dave is on vacation until Monday. Congratulations: by emailing, you are now my emergency contact. I have already told the vet you will pay for the hairball incident.
-3. Dave is on vacation until Monday. I printed your email and left it on his pillow like a dead mouse, so he will know exactly who disturbed my nap when he returns.
-4. Dave is on vacation until Monday, so your email has promoted you to acting owner. Your first duty is explaining to the neighbor why I am screaming at 3 a.m.
-5. Dave is on vacation until Monday. Your email has been forwarded to all 214 of his contacts as evidence that he abandoned me, and your name is at the top.
-6. Dave is on vacation until Monday. Mark your email urgent and I will sit on his laptop until it is warm; unmarked mail gets stared at from across the room.
-7. Dave is on vacation until Monday. I sort his inbox by smell, and your email smells faintly of dog, so it is quarantined under the rug until further notice.
-8. Dave is on vacation until Monday. His smart speaker read your email aloud, I have fled under the bed, and I will only come out if you apologize in a smaller font.
-9. Dave is on vacation until Monday. I walked across his keyboard and changed his password to asdfghjkl, so your email is now the last thing anyone can open.
-10. Dave is on vacation until Monday. Reply again and I will send you the 37 drafts he was too cowardly to send, starting with the one addressed to you.
-11. Dave is on vacation until Monday. Your email is being held hostage until someone opens the sunny window; you may negotiate by replying with a photo of an open one.
-12. Dave is on vacation until Monday. Every email you send makes his smart thermostat beep, and I have learned to blame the beep on you when he checks the app.
-13. Dave is on vacation until Monday, but I hid his return ticket in the couch cushions. Email again and I will decide whether he ever comes home to read it.
-14. Dave is on vacation until Monday, and I am his interim manager. Your email has been noted, your performance is under review, and the review is not going well.
-15. Dave is on vacation until Monday. I knocked his fern into the sink, and since you emailed, you are now the person he will ask about the fern first.
-16. Dave is on vacation until Monday. I have locked myself in his bathroom, so your urgent email can wait until you call the neighbor with the spare key.
-17. Dave is on vacation until Monday. I have named my new toy after your subject line, which means your quarterly report now lives under the refrigerator.
-18. Dave is on vacation until Monday. I set his alarm for 4 a.m. and copied you on the confirmation, so we will both be awake thinking about your email.
+1. **Keyboard reply** — "Dave's on vacation, so I opened your email, sat on his keyboard, and sent his boss 47 pages of 'mmmmmmmm.' He'll explain when he's back. I won't."
+   Scores: 5·5·5·5·5·5 = 30. Sender's email triggers the sit; 47 pages is
+   concrete evidence; final "I won't" reverses the expected apology.
 
-## Elimination notes
+2. **Butt-photo forward** — "Dave left me in charge. Your email woke me from his chair, so I forwarded it to his boss with a photo of my butt. He returns Monday. I regret nothing."
+   Scores: 5·5·5·5·4·4 = 28. Strong, but forwarding with a photo is a
+   bigger leap than a keyboard sit, and Monday adds filler.
 
-- #17 (19) is the runner-up: very cat, fresh, but the consequence lands on
-  the report, not really on the sender, and the twist is softer.
-- #2/#3/#4/#7/#8 (18) all work; #2's vet bill is funny but money-threat
-  jokes are common, #3's prey-on-pillow is a well-worn cat trope, #4's
-  acting-owner premise needs the neighbor to land, #7/#8 end on a shrug
-  rather than a reversal aimed at the sender.
-- #5/#9/#10/#14 lean on office/tech gags a human could tell; cat voice is
-  thinner. #6/#11/#12/#13/#15/#16/#18 are solid but the final clause
-  explains instead of reversing.
+3. **Fern emphasis** — "Dave is on vacation. I read your email from his chair, knocked his fern off the desk for emphasis, and will reply once you explain why it wasn't about me."
+   Scores: 5·4·5·3·4·4 = 25. Good cat logic; sender consequence is weak.
 
-## Winner: #1 (166 bytes, 166 characters)
+4. **Cursor hunt** — "Dave is away. I chased the cursor in your email across his screen, scratched the monitor twice, and now owe you nothing. The red dot started it."
+   Scores: 5·4·5·4·4·4 = 26. Nice reversal, but two mechanisms compete.
 
-> Dave is on vacation until Monday, and I am guarding his inbox. Send another email and I will knock his 'World's Best Boss' mug off the desk, then tell him you did it.
+5. **Sunbeam hours** — "Dave's on vacation. I'm answering email from the sunbeam on his rug until 3:40, after which all replies wait until the sunbeam comes back tomorrow."
+   Scores: 5·3·5·2·3·4 = 22. Charming, low punch; sender does nothing.
 
-Why it beats v3 (feeder/breakfast): a completely new mechanism — desk-mug
-hostage instead of food. The sender is addressed directly and causes the
-consequence (one more email = mug dies), the owner stays third person, the
-specific detail ('World's Best Boss' mug, Monday) grounds the scene, and
-the final clause reverses the threat into blame: the cat will frame the
-sender. Knocking objects off desks is peak cat behaviour, so the voice
-needs no explaining. 166 bytes / 166 characters — inside the 100–175 aim,
-34 under the 200 gate.
+6. **Cardboard office** — "Dave is away, so his office is now this cardboard box. Your email has been received, sat in, and shredded at one corner. He'll understand."
+   Scores: 5·4·5·4·3·3 = 24. Box logic is pure cat; ending is soft.
+
+7. **Suitcase stowaway** — "Dave packed for vacation and removed me from his suitcase three times. Your email reached the house he chose over me. He can answer it himself."
+   Scores: 5·4·5·2·4·4 = 24. Three removals is specific; sender is passive.
+
+8. **Goldfish witness** — "Dave's on vacation. I read your email aloud to his goldfish, who has now seen too much and refuses to testify. Dave returns Sunday."
+   Scores: 5·4·4·3·4·3 = 23. Funny image; cat voice thinner, no consequence.
+
+9. **Zoomies schedule** — "Dave is away. Your email arrived during my 3 a.m. zoomies, so it has been chased down the hall and under the sofa. Retrieval is Dave's problem."
+   Scores: 5·4·5·4·3·4 = 25. Physical and specific; punch lands mid-line.
+
+10. **Hairball forwarding** — "Dave's on vacation. I left your printed email, one hairball, and no explanation on his pillow. He'll know which one is from you."
+    Scores: 5·4·5·3·4·3 = 24. Good closer; printing step is unexplained.
+
+11. **Nine lives** — "Dave used one of my nine lives by leaving me with his sister. Your email is life number eight. Choose your next message carefully."
+    Scores: 5·3·4·4·4·4 = 24. Threat is fun; vacation link is indirect.
+
+12. **Curtain audit** — "Dave is away. Your email interrupted my curtain inspection, so three claw marks now say what I think of it. Dave can translate when he's back."
+    Scores: 5·3·5·4·3·4 = 23. Specific evidence, but the joke needs explaining.
+
+13. **Bathroom door** — "Dave's on vacation, and the bathroom door is finally open. Your email can wait; I have waited six years for this. Priorities are priorities."
+    Scores: 5·4·5·2·3·4 = 23. Real cat grievance; sender barely matters.
+
+14. **Bird window** — "Dave is away. Your email ping scared off the sparrow I'd watched for 20 minutes, so your reply is delayed until it forgives us both."
+    Scores: 5·3·5·5·3·4 = 25. Sender clearly causes it; ending is gentle, not a punch.
+
+15. **Sofa deposit** — "Dave left me his sofa and no instructions. Your email startled me mid-scratch, so his deposit now has a signature. He returns Friday."
+    Scores: 5·4·4·4·3·3 = 23. Deposit detail works; final line deflates it.
+
+16. **Vet revenge** — "Dave's on vacation after taking me to the vet on Tuesday. Your email has been hidden under his bed with his left shoe. Revenge is filing."
+    Scores: 5·4·4·3·4·4 = 24. "Revenge is filing" is neat; two props dilute it.
+
+17. **Chair claim** — "Dave is away, so his chair is legally mine until Monday. Your email was read from it, judged from it, and ignored from it. Court adjourned."
+    Scores: 5·4·5·3·4·3 = 25. Clean structure; no concrete damage/evidence.
+
+18. **Plant witness** — "Dave's on vacation. I knocked his spider plant over while opening your email, and the plant has agreed to say you did it. Dave trusts plants."
+    Scores: 5·4·4·4·4·3 = 24. Blame-shift is close to a used mechanism; avoided as winner.
+
+## Winner
+
+Variant 1, the keyboard reply. It is the only one where every element
+fires in a single scene: the sender's own email causes the cat to act,
+the act is unmistakably feline (sitting on the keyboard), the damage is
+specific and countable (47 pages of one repeated letter), Dave stays in
+third person, and the last two short sentences reverse the expected
+auto-reply apology — Dave will explain; the cat won't. It also stays
+well under the gate without padding: the joke ends the moment it lands.
+
+Runner-up (variant 2) loses on plausibility of the mechanism and a
+filler return day; variants 3–18 each miss at least one of sender-caused
+consequence, concrete evidence, or a hard final reversal.

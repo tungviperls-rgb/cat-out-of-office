@@ -4,16 +4,18 @@
 
 # Cat's Out-of-Office
 
-Entry for the make.fun bounty
-[u-geanvitor1-cat-s-out-of-office-aa7fccc5](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5):
-one short funny line — a cat's out-of-office auto-reply to whoever emails
-its owner while the owner is on vacation.
+Entry for the make.fun bounty:
+https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5
 
-> Dave is on vacation until Monday, and I am guarding his inbox. Send another email and I will knock his 'World's Best Boss' mug off the desk, then tell him you did it.
+One short funny line: the out-of-office auto-reply a cat sends to
+whoever emailed its owner Dave while Dave is on vacation.
 
-166 bytes / 166 characters (gate: 1–200 characters). The sender causes the
-consequence — one more email and the mug dies — and the final clause
-reverses the threat into blame: the cat will frame the sender.
+> Dave's on vacation, so I opened your email, sat on his keyboard, and sent his boss 47 pages of 'mmmmmmmm.' He'll explain when he's back. I won't.
+
+Length: 145 characters, 145 bytes (UTF-8). Gate: 1–200 characters;
+this entry also stays under the 195-byte safety target. The sender's
+own email triggers the cat, the damage is countable (47 pages), and
+the closing reversal refuses the apology an auto-reply would make.
 
 ## Run
 
@@ -21,8 +23,11 @@ reverses the threat into blame: the cat will frame the sender.
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` and prints it, with a byte/character
-count self-check against the 1–200 character gate before writing.
+This validates the entry against the gate (counting both characters
+and UTF-8 bytes), writes it to `/output/entry.txt`, and prints it.
 
-`variants.md` documents the 18 candidate lines, their mechanisms, counts,
-and the internal elimination that picked the winner.
+## Files
+
+- `main.py` — the entry plus its gate self-check.
+- `variants.md` — 18 internally competing variants and why this one won.
+- `LICENSE` — MIT.

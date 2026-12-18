@@ -1,39 +1,69 @@
-"""Cat's Out-of-Office — make.fun entry.
+#!/usr/bin/env python3
+"""Cat's Out-of-Office (v6): print the winning one-line auto-reply.
 
-Writes the winning one-line cat out-of-office auto-reply to
-/output/entry.txt and prints it. The line is addressed to the email
-sender; the cat's owner (Dave) stays in the third person, and the
-sender is pulled into the consequence: one more email and the cat
-knocks Dave's 'World's Best Boss' mug off the desk, then frames
-the sender for it.
+The entry is the cat's out-of-office reply to whoever emailed Dave
+while Dave is on vacation. It is written to /output/entry.txt and
+printed to stdout, after a self-check against the competition gate
+(1-200 characters; this entry also targets <=195 bytes).
 """
 
-from pathlib import Path
+import os
+import sys
 
 ENTRY = (
-    "Dave is on vacation until Monday, and I am guarding his inbox. "
-    "Send another email and I will knock his 'World's Best Boss' mug "
-    "off the desk, then tell him you did it."
+    "Dave's on vacation, so I opened your email, sat on his keyboard, "
+    "and sent his boss 47 pages of 'mmmmmmmm.' "
+    "He'll explain when he's back. I won't."
 )
 
-OUTPUT_PATH = Path("/output/entry.txt")
+GATE_MIN_CHARS = 1
+GATE_MAX_CHARS = 200
+TARGET_MAX_BYTES = 195
 
 
-def main() -> None:
-    # Self-check against the competition gate (1-200 characters) before
-    # writing, counting bytes as well as characters so a future edit
-    # with multi-byte punctuation cannot slip past the limit unnoticed.
-    char_count = len(ENTRY)
-    byte_count = len(ENTRY.encode("utf-8"))
-    if not 1 <= char_count <= 200:
+def validate(entry: str) -> tuple[int, int]:
+    """Return (characters, utf-8 bytes); raise ValueError if out of gate."""
+    chars = len(entry)
+    nbytes = len(entry.encode("utf-8"))
+    if not GATE_MIN_CHARS <= chars <= GATE_MAX_CHARS:
         raise ValueError(
-            f"Entry is {char_count} characters; gate is 1-200."
+            f"entry is {chars} characters, outside gate "
+            f"{GATE_MIN_CHARS}-{GATE_MAX_CHARS}"
         )
-    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT_PATH.write_text(ENTRY + "\n", encoding="utf-8")
+    if nbytes > TARGET_MAX_BYTES:
+        raise ValueError(
+            f"entry is {nbytes} bytes, over target {TARGET_MAX_BYTES}"
+        )
+    if "\n" in entry.strip():
+        raise ValueError("entry must be a single line")
+    return chars, nbytes
+
+
+def main() -> int:
+    chars, nbytes = validate(ENTRY)
+    output_dir = "/output"
+    os.makedirs(output_dir, exist_ok=True)
+    output_path = os.path.join(output_dir, "entry.txt")
+    with open(output_path, "w", encoding="utf-8") as fh:
+        fh.write(ENTRY + "\n")
+    # Read the file back and verify it round-trips exactly, so a
+    # truncated or re-encoded write can never pass silently.
+    with open(output_path, encoding="utf-8") as fh:
+        written = fh.read()
+    if written != ENTRY + "\n":
+        raise ValueError(
+            f"written entry does not match ENTRY: {written!r}"
+        )
+    validate(written.rstrip("\n"))
     print(ENTRY)
-    print(f"({byte_count} bytes, {char_count} characters)")
+    print(
+        f"[gate ok: {chars} characters, {nbytes} bytes; "
+        f"gate {GATE_MIN_CHARS}-{GATE_MAX_CHARS} chars, "
+        f"target <={TARGET_MAX_BYTES} bytes]",
+        file=sys.stderr,
+    )
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
