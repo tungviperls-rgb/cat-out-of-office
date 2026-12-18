@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [Cat's Out-of-Office](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5): one short, funny line — the out-of-office email auto-reply a cat sets up while its owner is away on vacation.
 
-Dave's cat accepts your meeting for him and puts you on litter-box duty. Thursdays, starting tonight.
+Dave's cat has linked your email to its feeder. Every message you send now means breakfast.
 
 ## Run
 
@@ -14,4 +14,4 @@ Dave's cat accepts your meeting for him and puts you on litter-box duty. Thursda
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (153 characters, within the 1–200 character gate) and prints it.
+Writes the line to `/output/entry.txt` (within the 1–200 character gate) and prints it.

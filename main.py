@@ -1,11 +1,11 @@
-"""Cat's Out-of-Office v2: writes the cat's one-line auto-reply to /output/entry.txt."""
+"""Cat's Out-of-Office v3: writes the cat's one-line auto-reply to /output/entry.txt."""
 
 import os
 
 LINE = (
-    "Auto-reply from Dave's cat: he's on vacation until Monday. "
-    "I've accepted your meeting for him and put you on litter-box duty "
-    "Thursdays, starting tonight."
+    "Dave's cat here: he's on vacation until Monday. "
+    "Your email triggered my feeder, so I expect breakfast every time you write. "
+    "Choose your next message carefully."
 )
 
 
