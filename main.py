@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
-"""Cat's Out-of-Office (v6): print the winning one-line auto-reply.
+"""Cat's Out-of-Office (v7): print the winning one-line auto-reply.
 
 The entry is the cat's out-of-office reply to whoever emailed Dave
 while Dave is on vacation. It is written to /output/entry.txt and
 printed to stdout, after a self-check against the competition gate
-(1-200 characters; this entry also targets <=195 bytes).
+(1-200 characters; this entry also targets <=195 bytes, with the
+100-160 byte aim for a one-line joke kept as a soft target).
 """
 
 import os
 import sys
 
 ENTRY = (
-    "Dave's on vacation, so I opened your email, sat on his keyboard, "
-    "and sent his boss 47 pages of 'mmmmmmmm.' "
-    "He'll explain when he's back. I won't."
+    "Dave's on vacation. You emailed, so you're my door opener now: "
+    "key under the mat, 6 p.m. sharp. "
+    "Out, then in, then out. Don't be late again."
 )
 
 GATE_MIN_CHARS = 1

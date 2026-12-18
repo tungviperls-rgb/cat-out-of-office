@@ -10,12 +10,14 @@ https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5
 One short funny line: the out-of-office auto-reply a cat sends to
 whoever emailed its owner Dave while Dave is on vacation.
 
-> Dave's on vacation, so I opened your email, sat on his keyboard, and sent his boss 47 pages of 'mmmmmmmm.' He'll explain when he's back. I won't.
+> Dave's on vacation. You emailed, so you're my door opener now: key under the mat, 6 p.m. sharp. Out, then in, then out. Don't be late again.
 
-Length: 145 characters, 145 bytes (UTF-8). Gate: 1–200 characters;
+Length: 140 characters, 140 bytes (UTF-8). Gate: 1–200 characters;
 this entry also stays under the 195-byte safety target. The sender's
-own email triggers the cat, the damage is countable (47 pages), and
-the closing reversal refuses the apology an auto-reply would make.
+own email conscripts them as the cat's door staff tonight, the orders
+are concrete (key under the mat, 6 p.m. sharp), the out/in/out loop
+is pure cat, and the closer scolds the sender for being late before
+they have even arrived.
 
 ## Run
 
@@ -29,5 +31,5 @@ and UTF-8 bytes), writes it to `/output/entry.txt`, and prints it.
 ## Files
 
 - `main.py` — the entry plus its gate self-check.
-- `variants.md` — 18 internally competing variants and why this one won.
+- `variants.md` — 20 internally competing variants and why this one won.
 - `LICENSE` — MIT.
