@@ -10,14 +10,13 @@ https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5
 One short funny line: the out-of-office auto-reply a cat sends to
 whoever emailed its owner Dave while Dave is on vacation.
 
-> Dave's on vacation. You emailed, so you're my door opener now: key under the mat, 6 p.m. sharp. Out, then in, then out. Don't be late again.
+> Dave's on vacation. I slept in his suitcase, so he's at the beach in my bell collar. Shake a treat bag at 6; he'll come running.
 
-Length: 140 characters, 140 bytes (UTF-8). Gate: 1–200 characters;
-this entry also stays under the 195-byte safety target. The sender's
-own email conscripts them as the cat's door staff tonight, the orders
-are concrete (key under the mat, 6 p.m. sharp), the out/in/out loop
-is pure cat, and the closer scolds the sender for being late before
-they have even arrived.
+Length: 128 characters, 128 bytes (UTF-8). Gate: 1–200 characters;
+this entry also stays under the 195-byte safety target. The cat
+slept in Dave's suitcase, so Dave is at the beach wearing the cat's
+bell collar, and the sender is told to shake a treat bag at 6 to
+summon him — the owner now comes running like the cat.
 
 ## Run
 
@@ -26,7 +25,8 @@ python3 main.py
 ```
 
 This validates the entry against the gate (counting both characters
-and UTF-8 bytes), writes it to `/output/entry.txt`, and prints it.
+and UTF-8 bytes), writes it to `entry.txt` in `MAKEFUN_OUTPUT_DIR`
+(or `/output` by default), and prints it.
 
 ## Files
 

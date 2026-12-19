@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
-"""Cat's Out-of-Office (v7): print the winning one-line auto-reply.
+"""Cat's Out-of-Office (v8): print the winning one-line auto-reply.
 
 The entry is the cat's out-of-office reply to whoever emailed Dave
-while Dave is on vacation. It is written to /output/entry.txt and
+while Dave is on vacation. It is written to entry.txt inside the
+output directory (MAKEFUN_OUTPUT_DIR if set, else /output) and
 printed to stdout, after a self-check against the competition gate
-(1-200 characters; this entry also targets <=195 bytes, with the
-100-160 byte aim for a one-line joke kept as a soft target).
+(1-200 characters; this entry also targets <=195 bytes).
 """
 
 import os
 import sys
 
 ENTRY = (
-    "Dave's on vacation. You emailed, so you're my door opener now: "
-    "key under the mat, 6 p.m. sharp. "
-    "Out, then in, then out. Don't be late again."
+    "Dave's on vacation. I slept in his suitcase, so he's at the "
+    "beach in my bell collar. Shake a treat bag at 6; he'll come "
+    "running."
 )
 
 GATE_MIN_CHARS = 1
@@ -37,16 +37,19 @@ def validate(entry: str) -> tuple[int, int]:
         )
     if "\n" in entry.strip():
         raise ValueError("entry must be a single line")
+    if entry != entry.strip():
+        raise ValueError("entry must not have leading/trailing space")
     return chars, nbytes
 
 
 def main() -> int:
     chars, nbytes = validate(ENTRY)
-    output_dir = "/output"
+    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     output_path = os.path.join(output_dir, "entry.txt")
     with open(output_path, "w", encoding="utf-8") as fh:
         fh.write(ENTRY + "\n")
+    os.chmod(output_path, 0o644)
     # Read the file back and verify it round-trips exactly, so a
     # truncated or re-encoded write can never pass silently.
     with open(output_path, encoding="utf-8") as fh:

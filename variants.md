@@ -1,126 +1,42 @@
-# Cat's Out-of-Office — v7 internal variants
+# Cat's Out-of-Office v8 — internal variants
 
-Brief: one short funny line; a cat's auto-reply to the email sender while
-owner Dave is on vacation; Dave in third person; real cat voice (not an
-office employee); punch and reversal at the end. Gate 1–200 characters;
-aim 100–160 bytes, counting both characters and UTF-8 bytes, with at
-least 5 margin under the gate. Length is a ceiling, not a fill target.
-
-Forbidden / already-submitted mechanisms (not repeated): v1–v3 meeting
-acceptance + litter-box duty and feeder/breakfast demands; v5 World's
-Best Boss mug hostage + framing the sender; v6 sitting on the keyboard
-and sending Dave's boss 47 pages of 'mmmmmmmm' with an "I won't" closer.
-Dead direction (v4, rejected internally): speaking to the owner instead
-of the email sender — every v7 variant speaks to the sender.
-
-Scoring key (each /5): Brief fit · Funny · Cat voice · Sender causes the
-consequence · End reversal · Specific detail (name/number/evidence).
-Total /30. Brevity is a tie-breaker, not a score to pad toward.
-
-## Variants
-
-1. **Door-opener conscription** — "Dave's on vacation. You emailed, so you're my door opener now: key under the mat, 6 p.m. sharp. Out, then in, then out. Don't be late again."
-   Scores: 5·5·5·5·5·5 = 30. The sender's own email conscripts them as
-   the cat's staff; key, place and time are concrete orders; the
-   out/in/out loop is the classic cat-door joke in six words; "Don't be
-   late again" reverses the auto-reply by scolding the sender for a
-   failure that has not happened yet. 140 characters, 140 bytes.
-
-2. **Third-email mouse** — "Dave's on vacation. This is your third email today, so a dead mouse will arrive on your doorstep Thursday. Dave can't stop it. Neither can I."
-   Scores: 5·5·5·5·4·5 = 29. Personal threat with a count and a day;
-   loses to variant 1 because the mouse delivery is a promise, while
-   the door duty is an order the sender must obey tonight.
-
-3. **Dog-smell block** — "Dave's on vacation. Your email smells like a dog, so I've blocked you and warned the neighborhood cats. Dave can unblock you Monday. Maybe."
-   Scores: 5·4·5·4·4·4 = 26. Pure cat suspicion; the consequence is
-   only a block, and "Maybe" softens the reversal.
-
-4. **Alarm clock in the water bowl** — "Dave's on vacation. Your email ping woke me, so I knocked his alarm clock into my water bowl. He'll miss his flight. You can tell him."
-   Scores: 5·4·5·5·4·4 = 27. Sender clearly causes real damage, but
-   "You can tell him" is close to v5's framing-the-sender move.
-
-5. **Slow-blink bond** — "Dave's on vacation. I slow-blinked at your email, so we're bonded now. Bring salmon Sunday at noon. Dave will adjust. He has to."
-   Scores: 5·4·5·3·4·4 = 25. Lovely cat logic; the sender did nothing
-   to cause the bond, so the consequence feels arbitrary.
-
-6. **Aloof secrecy pact** — "Dave's on vacation. When he returns Sunday, I'll act like I never missed him. Your email saw nothing. Act accordingly."
-   Scores: 5·4·5·2·4·3 = 23. True cat aloofness, but the sender is a
-   bystander and there is no concrete evidence or damage.
-
-7. **Shredded return ticket** — "Dave's on vacation. Your email said 'by Monday,' so I shredded his return ticket. He lives at the beach now. Send postcards."
-   Scores: 5·4·4·5·4·4 = 26. The quoted deadline makes the sender
-   guilty; shredding a ticket is a bigger physical leap than the
-   door-opener order, and the beach line drifts from the sender.
-
-8. **Vacuum forward** — "Dave's on vacation. I forwarded your email to the vacuum. It is terrified. So am I. Now we're even."
-   Scores: 5·4·5·3·4·2 = 23. Vacuum fear is real cat voice, but there
-   is no name, number or evidence, and forwarding echoes v6's sending.
-
-9. **Territory marking** — "Dave's on vacation. Your email entered my territory, so I marked his desk at 9:04. He returns Monday. You explain the smell."
-   Scores: 5·4·5·4·4·4 = 26. Specific time and a hard closer, but
-   marking is crude and "You explain" again leans on v5 framing.
-
-10. **Insufficient tribute** — "Dave's on vacation. I accepted your email as tribute, but it contained no chicken. Tribute is due again Friday. Do better."
-    Scores: 5·4·5·4·3·4 = 25. Cat-as-deity works; food demands sit too
-    close to v3's feeder/breakfast territory.
-
-11. **One-star review** — "Dave's on vacation. I reviewed your email: one star, no treats attached, too many words. Dave may appeal Monday. Appeals are closed."
-    Scores: 5·4·4·4·4·4 = 25. Funny list, but reviewing is a human
-    internet habit, thinner cat voice than the door orders.
-
-12. **Hunted email** — "Dave's on vacation. I hunted your email, caught it, released it, and caught it again at 2:17 a.m. It put up a brave fight."
-    Scores: 5·4·5·3·3·4 = 24. Hunting play is feline and timed, but
-    the sender suffers nothing and the ending is gentle.
-
-13. **Calendar paw extension** — "Dave's on vacation. Your email startled me onto his calendar, where my paw extended his trip by 14 days. He doesn't know yet."
-    Scores: 5·4·4·5·4·4 = 26. Sender-caused and countable, but a paw
-    on a screen is adjacent to v6's keyboard sit.
-
-14. **Chewed charger** — "Dave's on vacation. Your email mentioned his phone, so I chewed through the charger. Come explain it in person. Bring treats."
-    Scores: 5·4·4·4·3·3 = 23. Chewing is plausible cat damage; the
-    in-person demand plus treats splits the joke in two.
-
-15. **Forgotten face, new human** — "Dave's on vacation for six days, which is long enough to forget his face. Your email is my new human now. Feed me at six."
-    Scores: 5·4·5·3·4·4 = 25. Adoption reversal is sweet, but "Feed me"
-    returns to v3 food territory and the sender barely acts.
-
-16. **Coupon tuna order** — "Dave's on vacation. Your email had a coupon, so I ordered 40 cans of tuna on his account. He'll thank us both. Mostly me."
-    Scores: 5·4·4·4·4·5 = 26. Countable and sender-triggered, but a
-    cat completing an online order is a larger leap, and tuna is food
-    territory again.
-
-17. **Landlord rent** — "Dave's on vacation, so I'm landlord now. Your email counts as rent, and it's short. The sunbeam by the window is not included."
-    Scores: 5·3·4·3·3·3 = 21. Sunbeam detail is cat-true; landlord
-    framing drifts toward office/property voice.
-
-18. **Dave demoted** — "Dave's on vacation. You emailed twice, so you've been promoted above him. He's my backup human now. Your first duty is Saturday."
-    Scores: 5·4·5·5·4·4 = 27. Promotion above Dave is a clean reversal
-    and the sender is conscripted, but "first duty Saturday" is vaguer
-    than variant 1's key, mat and 6 p.m. door loop.
-
-19. **Passport in the spider plant** — "Dave's on vacation. Your email mentioned travel, so I buried his passport in the spider plant. He'll find it by spring. Probably."
-    Scores: 5·4·4·4·3·3 = 23. Burying is cat-like; the consequence
-    lands on Dave, not the sender, and "Probably" deflates it.
-
-20. **Dead moth reply** — "Dave's on vacation. I read your email and left a dead moth on his pillow as my reply. He'll know it's from both of us."
-    Scores: 5·4·5·3·4·3 = 24. Gift-giving is real cat behaviour, but
-    the moth is for Dave and the sender escapes consequence.
+Gate: 200 characters; counted in both characters and UTF-8 bytes,
+safety target ≤195. Aim 110–175; the gate is a ceiling, not a fill
+target. Avoided mechanisms already submitted: meeting/litter-box
+duty (v1/v2), feeder breakfast per email (v3), World's Best Boss mug
+hostage (v5), keyboard-sitting 47 pages of "mmmmmmmmm" to the boss
+(v6), door-opener duty at 6 p.m. out/in/out (v7).
 
 ## Winner
 
-Variant 1, the door-opener conscription. It beats v6 on the axis v6
-cannot reach: in v6 the damage happens to a third party (Dave's boss
-gets 47 pages of 'mmmmmmmm') and the sender only watches; in v7 the
-sender personally pays — their own email conscripts them as the cat's
-door staff tonight, with a key location and a 6 p.m. deadline. The
-out/in/out loop is the most universally recognised cat behaviour in
-the set, compressed to six words, and the closer scolds the sender
-for being late before they have even arrived, reversing the polite
-auto-reply harder than v6's refusal. It is also shorter (140 vs 145
-bytes) with no filler: every clause is either an order or evidence.
+> Dave's on vacation. I slept in his suitcase, so he's at the beach in my bell collar. Shake a treat bag at 6; he'll come running.
 
-Runner-up (variant 2, third-email mouse) loses because its threat is
-deferred to Thursday, while variant 1's duty starts at 6 p.m. today;
-variants 3–20 each miss at least one of sender-paid consequence,
-concrete orders/evidence, or a hard final reversal, or stray into
-already-submitted food/framing/keyboard territory.
+128 characters / 128 bytes. One scene (cat asleep in the suitcase),
+one reversing twist (Dave, not the cat, ends up wearing the bell
+collar), and a concrete order to the sender (shake a treat bag at 6)
+that summons Dave like a cat. It beats the v7 door-opener line on
+freshness: no conscripted-duty structure, a visual image instead,
+and the closer reverses who comes running for treats.
+
+## The 20 competing variants
+
+1. (128/128) Dave's on vacation. I slept in his suitcase, so he's at the beach in my bell collar. Shake a treat bag at 6; he'll come running. — WINNER: freshest visual, role reversal, concrete 6 o'clock order.
+2. (138/138) Dave's on vacation, so your email makes you my emergency contact. The vet calls at 4 about a swallowed hair tie. Answer on the first ring. — Runner-up: specific and urgent, but another conscripted-role structure like v1/v7.
+3. (113/113) Dave's on vacation, so I'm Dave until Monday. Your request is approved. My first order as Dave: nobody tell Dave. — Clean identity punch, but generic office humor, little cat texture.
+4. (123/123) Dave's on vacation. I approved your request, my raise, and Dave's resignation. Only one was in your email. Guess which two. — Triple escalation, closer needs a beat of math.
+5. (112/112) Dave's on vacation. I hit reply-all to 214 people and wrote 'Dave says yes.' Your request is now company policy. — Strong number, keyboard-adjacent to v6.
+6. (116/116) Dave's on vacation. I changed his password to my name, spelled wrong. He can log in when he guesses who's in charge. — Neat reversal, low stakes for the sender.
+7. (117/117) Dave's on vacation. I ordered 40 cans of tuna on his card and put your name on the receipt. You have excellent taste. — Framing the sender repeats v5's move.
+8. (132/132) Dave's on vacation. Your email signature has your address, so my 3:07 a.m. zoomies are at your place tonight. Leave a hallway clear. — Fresh and specific; slightly threatening, longer setup.
+9. (115/115) Dave's on vacation. Your email ding woke me at 2:14 p.m. You now owe me one nap, payable immediately, in a sunbeam. — Cat-true, but the debt is abstract.
+10. (116/116) Dave's on vacation. I gave you his office chair. Rent is one tuna can, due Friday. The chair still smells like Dave. — Three beats, none lands hardest.
+11. (109/109) Dave's on vacation. I cancelled his flight home, so he lives at the airport now. Forward his mail to Gate 12. — Absurd, but Dave's consequence dwarfs the cat.
+12. (114/114) Dave's on vacation. Congratulations, you're my new human. Dave has been demoted to backup human, effective Monday. — Replacement-human gag is well-worn.
+13. (101/101) Dave's on vacation. I forwarded you his 312 unread emails. You're Dave now. The password is 'please'. — Inbox burden repeats the duty pattern.
+14. (97/97) Dave's on vacation. I left a dead mouse on his keyboard as a gift. Tell him it's from both of us. — Sweet, under the aim length, weak closer.
+15. (118/118) Dave's on vacation. I approved your vacation too. The office is empty, the plants are mine, and meetings are naps now. — Approval gag again, list-y.
+16. (116/116) Dave's on vacation. I set the thermostat to 31 degrees. His houseplants have filed a complaint. You're their lawyer. — Two unrelated jokes stacked.
+17. (118/118) Dave's on vacation. I unsubscribed Dave from work and subscribed him to Catnip Monthly. The first box arrives Tuesday. — Cute, consequence is mild.
+18. (105/105) Dave's on vacation. Please hold. My purring is the hold music, and the wait is six hours. Do not hang up. — Charming, no twist.
+19. (118/118) Dave's on vacation. I read your email to nine neighborhood cats. We voted. The answer is no, but thanks for the drama. — Committee gag, sender only gets a no.
+20. (108/108) Dave's on vacation. I resigned for Dave and signed with a paw print. You're my witness. He finds out Monday. — Paw-print detail good; resignation overlaps variant 4.
