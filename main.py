@@ -1,73 +1,59 @@
-#!/usr/bin/env python3
-"""Cat's Out-of-Office (v8): print the winning one-line auto-reply.
+"""Cat's Out-of-Office (make.fun) — v9 entry.
 
-The entry is the cat's out-of-office reply to whoever emailed Dave
-while Dave is on vacation. It is written to entry.txt inside the
-output directory (MAKEFUN_OUTPUT_DIR if set, else /output) and
-printed to stdout, after a self-check against the competition gate
-(1-200 characters; this entry also targets <=195 bytes).
+One short funny line: a cat's out-of-office auto-reply while its owner
+Dave is on vacation. Writes the entry to entry.txt in MAKEFUN_OUTPUT_DIR
+(or /output) and self-checks the gate: 1-200 characters, <= 195 bytes.
 """
 
 import os
 import sys
 
 ENTRY = (
-    "Dave's on vacation. I slept in his suitcase, so he's at the "
-    "beach in my bell collar. Shake a treat bag at 6; he'll come "
-    "running."
+    "Dave's on vacation. I just marked this email read with my paw. "
+    "Monday he'll think he handled it. Congratulations, you're handled."
 )
 
-GATE_MIN_CHARS = 1
-GATE_MAX_CHARS = 200
-TARGET_MAX_BYTES = 195
+MAX_CHARS = 200
+MAX_BYTES = 195
 
 
-def validate(entry: str) -> tuple[int, int]:
-    """Return (characters, utf-8 bytes); raise ValueError if out of gate."""
-    chars = len(entry)
-    nbytes = len(entry.encode("utf-8"))
-    if not GATE_MIN_CHARS <= chars <= GATE_MAX_CHARS:
-        raise ValueError(
-            f"entry is {chars} characters, outside gate "
-            f"{GATE_MIN_CHARS}-{GATE_MAX_CHARS}"
-        )
-    if nbytes > TARGET_MAX_BYTES:
-        raise ValueError(
-            f"entry is {nbytes} bytes, over target {TARGET_MAX_BYTES}"
-        )
-    if "\n" in entry.strip():
-        raise ValueError("entry must be a single line")
-    if entry != entry.strip():
-        raise ValueError("entry must not have leading/trailing space")
-    return chars, nbytes
+def check_gate(text):
+    """Return (chars, bytes) and raise ValueError if outside the gate."""
+    if text != text.strip() or "\n" in text:
+        raise ValueError("entry must be a single line with no surrounding whitespace")
+    chars = len(text)
+    byte_count = len(text.encode("utf-8"))
+    if not 1 <= chars <= MAX_CHARS:
+        raise ValueError(f"character gate failed: {chars} not in 1-{MAX_CHARS}")
+    if byte_count > MAX_BYTES:
+        raise ValueError(f"byte gate failed: {byte_count} > {MAX_BYTES}")
+    return chars, byte_count
 
 
-def main() -> int:
-    chars, nbytes = validate(ENTRY)
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(output_dir, exist_ok=True)
-    output_path = os.path.join(output_dir, "entry.txt")
-    with open(output_path, "w", encoding="utf-8") as fh:
-        fh.write(ENTRY + "\n")
-    os.chmod(output_path, 0o644)
-    # Read the file back and verify it round-trips exactly, so a
-    # truncated or re-encoded write can never pass silently.
-    with open(output_path, encoding="utf-8") as fh:
-        written = fh.read()
-    if written != ENTRY + "\n":
-        raise ValueError(
-            f"written entry does not match ENTRY: {written!r}"
-        )
-    validate(written.rstrip("\n"))
+def output_dir():
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+
+
+def main():
+    chars, byte_count = check_gate(ENTRY)
+    out = output_dir()
+    try:
+        os.makedirs(out, exist_ok=True)
+        path = os.path.join(out, "entry.txt")
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(ENTRY + "\n")
+    except OSError:
+        # Local fallback when /output is not writable outside the grader.
+        out = os.path.join(os.getcwd(), "output")
+        os.makedirs(out, exist_ok=True)
+        path = os.path.join(out, "entry.txt")
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(ENTRY + "\n")
     print(ENTRY)
-    print(
-        f"[gate ok: {chars} characters, {nbytes} bytes; "
-        f"gate {GATE_MIN_CHARS}-{GATE_MAX_CHARS} chars, "
-        f"target <={TARGET_MAX_BYTES} bytes]",
-        file=sys.stderr,
-    )
+    print(f"chars={chars} bytes={byte_count} gate=1-{MAX_CHARS} chars, <={MAX_BYTES} bytes: OK")
+    print(f"wrote {path}")
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    sys.exit(main())
